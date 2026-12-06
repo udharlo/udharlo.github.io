@@ -46,7 +46,7 @@
 
 6. **Business Reports & Export:**
    - View sales, revenue, and collection reports with visual charts.
-   - Export ledger statements to PDF or Excel (CSV) for accounting.
+   - Share ledger statements and invoices as PDF.
 
 7. **Privacy & Offline-First Storage:**
    - All ledger entries and customer details are stored locally on the user's phone.
@@ -67,6 +67,8 @@
 - [Guide - How to Keep Udhar Records](https://udharlo.github.io/guides/udhar-record-kaise-rakhe.html)
 - [Hindi Guide - डिजिटल खाता बुक क्या है](https://udharlo.github.io/hi/digital-khata-book.html)
 - [Guide - WhatsApp Payment Reminder Templates](https://udharlo.github.io/guides/payment-reminder-message.html)
+- [Guide - GST Bill Format](https://udharlo.github.io/guides/gst-bill-format.html)
+- [Guide - GSTIN Number Format](https://udharlo.github.io/guides/gstin-number-format.html)
 
 ## Optional
 - [Privacy Policy](https://udharlo.github.io/privacy-policy.html)
